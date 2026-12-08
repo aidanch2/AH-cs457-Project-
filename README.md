@@ -10,4 +10,4 @@ CLI flags:
 1) client: -i (hostname), -p (port)
 2) Server: -p (port)
 
-repository layout
+repository layout: every file is named exactly what i was told to name it in sprint 5
