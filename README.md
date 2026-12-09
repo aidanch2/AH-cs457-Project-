@@ -11,3 +11,6 @@ CLI flags:
 2) Server: -p (port)
 
 repository layout: every file is named exactly what i was told to name it in sprint 5
+
+## Sprint 5 Walkthrough Video Link!!
+https://youtu.be/BF7ZQL-cuJM
